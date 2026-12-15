@@ -2,6 +2,7 @@
 
 [![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0%20%28Init--only%29-blue)](https://lean-lang.org/)
 [![Axioms](https://img.shields.io/badge/Custom%20Axioms-0-brightgreen)](#verification)
+[![unsolved-science PR](https://img.shields.io/badge/unsolved--science-PR%20%234963-purple)](https://github.com/Okidoki9903/unsolved-science/pull/4963)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 Standalone, first-principles Lean 4 (`v4.36.0`, `Init`-only, zero external imports) formalization and independent Python verification resolving **Open Problem (4)** of Lackner & Panholzer (2016) as highlighted in A. Srakar (2025), *"Short survey of results and open problems for parking problems on random trees"* ([arXiv:2505.15826](https://arxiv.org/abs/2505.15826), Sections 3 and 5).
