@@ -1,0 +1,23 @@
+{
+  "title": "FORM-21022: Total and Individual Displacements for Tree and Mapping Parking Functions",
+  "description": "Standalone, first-principles Lean 4 (v4.36.0, Init-only, zero external imports) formalization and independent Python verification resolving Open Problem (4) of Lackner & Panholzer (2016) as highlighted in A. Srakar (2025), \"Short survey of results and open problems for parking problems on random trees\" ([arXiv:2505.15826](https://arxiv.org/abs/2505.15826), Sections 3 and 5).",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2505.15826",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}
